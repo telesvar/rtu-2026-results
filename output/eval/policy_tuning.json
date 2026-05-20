@@ -1,0 +1,44 @@
+{
+  "sample_count": 252,
+  "split_counts": {
+    "train": 170,
+    "validation": 42,
+    "test": 40
+  },
+  "learned_params": {
+    "SD_POLICY_BINARY_PRINTABLE_THRESHOLD": 0.85,
+    "SD_POLICY_ANALYSIS_MAX_BYTES": 262144,
+    "SD_POLICY_ANALYSIS_MAX_LINES": 4096,
+    "SD_POLICY_ANALYSIS_SAMPLE_FRACTION": 0.95,
+    "SD_POLICY_ANALYSIS_WINDOW_COUNT": 2,
+    "SD_POLICY_ANALYSIS_SINGLE_LINE_PROBE_BYTES": 32768,
+    "SD_POLICY_GENERATED_DENSE_PRODUCT_SCALE": 14,
+    "SD_POLICY_STRUCTURED_ROUTE_THRESHOLD": 0.56825,
+    "SD_POLICY_GENERATED_ROUTE_THRESHOLD": 0.3959031428571429
+  },
+  "best_matched_count_train": 170,
+  "best_matched_count_validation": 42,
+  "best_matched_count_test": 40,
+  "structured_score_range": {
+    "structured_min": 0.5745,
+    "plain_text_max": 0.562
+  },
+  "generated_score_range": {
+    "generated_min": 0.5312142857142857,
+    "generated_other_max": 0.260592
+  },
+  "derived_thresholds": {
+    "structured": {
+      "positive_min": 0.5745,
+      "negative_max": 0.562,
+      "margin": 0.012499999999999956,
+      "derived_from_margin": true
+    },
+    "generated": {
+      "positive_min": 0.5312142857142857,
+      "negative_max": 0.260592,
+      "margin": 0.27062228571428576,
+      "derived_from_margin": true
+    }
+  }
+}

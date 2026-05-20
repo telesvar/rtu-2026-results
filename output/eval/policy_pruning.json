@@ -1,0 +1,31 @@
+{
+  "full_validation_accuracy": 1.0,
+  "full_test_accuracy": 1.0,
+  "ablations": [
+    {
+      "name": "SD_POLICY_GENERATED_DENSE_PRODUCT_SCALE",
+      "validation_accuracy": 0.952,
+      "test_accuracy": 0.9
+    },
+    {
+      "name": "SD_POLICY_STRUCTURED_ROUTE_THRESHOLD",
+      "validation_accuracy": 1.0,
+      "test_accuracy": 1.0
+    },
+    {
+      "name": "SD_POLICY_GENERATED_ROUTE_THRESHOLD",
+      "validation_accuracy": 1.0,
+      "test_accuracy": 1.0
+    },
+    {
+      "name": "SD_POLICY_ANALYSIS_SAMPLE_FRACTION",
+      "validation_accuracy": 0.762,
+      "test_accuracy": 0.75
+    },
+    {
+      "name": "SD_POLICY_ANALYSIS_WINDOW_COUNT",
+      "validation_accuracy": 0.667,
+      "test_accuracy": 0.675
+    }
+  ]
+}

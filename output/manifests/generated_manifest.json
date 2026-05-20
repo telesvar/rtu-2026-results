@@ -1,0 +1,4955 @@
+{
+  "format_version": 4,
+  "description": "Deterministic synthetic corpus for smart-diff. The synthetic layer is format-inspired but profile-family-generic: it models human-authored text, structure-shaped text, machine-shaped text, and binary artifacts without teaching the router named file formats.",
+  "case_count": 252,
+  "cases": [
+    {
+      "id": "prose_00",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_00/before.dat",
+      "after": "cases/prose_00/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_01",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_01/before.dat",
+      "after": "cases/prose_01/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_02",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_02/before.dat",
+      "after": "cases/prose_02/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_03",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_03/before.dat",
+      "after": "cases/prose_03/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_04",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_04/before.dat",
+      "after": "cases/prose_04/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_05",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_05/before.dat",
+      "after": "cases/prose_05/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_06",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/prose_06/before.dat",
+      "after": "cases/prose_06/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_07",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/prose_07/before.dat",
+      "after": "cases/prose_07/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_08",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/prose_08/before.dat",
+      "after": "cases/prose_08/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_09",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/prose_09/before.dat",
+      "after": "cases/prose_09/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_10",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_10/before.dat",
+      "after": "cases/prose_10/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_11",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_11/before.dat",
+      "after": "cases/prose_11/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_12",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_12/before.dat",
+      "after": "cases/prose_12/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_13",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_13/before.dat",
+      "after": "cases/prose_13/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_14",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_14/before.dat",
+      "after": "cases/prose_14/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "prose_15",
+      "profile_family": "plain_text",
+      "artifact_family": "natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/prose_15/before.dat",
+      "after": "cases/prose_15/after.dat",
+      "note": "Ordinary narrative prose should remain on the plain text-delta profile.",
+      "inspiration": [
+        "plain text",
+        "documentation",
+        "essay"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "technical_prose_00",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/technical_prose_00/before.dat",
+      "after": "cases/technical_prose_00/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_01",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/technical_prose_01/before.dat",
+      "after": "cases/technical_prose_01/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_02",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/technical_prose_02/before.dat",
+      "after": "cases/technical_prose_02/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_03",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/technical_prose_03/before.dat",
+      "after": "cases/technical_prose_03/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_04",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/technical_prose_04/before.dat",
+      "after": "cases/technical_prose_04/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_05",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/technical_prose_05/before.dat",
+      "after": "cases/technical_prose_05/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_06",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/technical_prose_06/before.dat",
+      "after": "cases/technical_prose_06/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_07",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/technical_prose_07/before.dat",
+      "after": "cases/technical_prose_07/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_08",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/technical_prose_08/before.dat",
+      "after": "cases/technical_prose_08/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "technical_prose_09",
+      "profile_family": "plain_text",
+      "artifact_family": "technical_narrative",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/technical_prose_09/before.dat",
+      "after": "cases/technical_prose_09/after.dat",
+      "note": "Technical narrative text should stay on the plain text-delta profile.",
+      "inspiration": [
+        "design notes",
+        "methodology",
+        "operations prose"
+      ],
+      "traits": [
+        "human_authored",
+        "multi_line",
+        "technical_language"
+      ]
+    },
+    {
+      "id": "review_notes_00",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/review_notes_00/before.dat",
+      "after": "cases/review_notes_00/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_01",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/review_notes_01/before.dat",
+      "after": "cases/review_notes_01/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_02",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/review_notes_02/before.dat",
+      "after": "cases/review_notes_02/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_03",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/review_notes_03/before.dat",
+      "after": "cases/review_notes_03/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_04",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/review_notes_04/before.dat",
+      "after": "cases/review_notes_04/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_05",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/review_notes_05/before.dat",
+      "after": "cases/review_notes_05/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_06",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/review_notes_06/before.dat",
+      "after": "cases/review_notes_06/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_07",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/review_notes_07/before.dat",
+      "after": "cases/review_notes_07/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_08",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/review_notes_08/before.dat",
+      "after": "cases/review_notes_08/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "review_notes_09",
+      "profile_family": "plain_text",
+      "artifact_family": "review_notes",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/review_notes_09/before.dat",
+      "after": "cases/review_notes_09/after.dat",
+      "note": "Human review notes should remain on the plain text-delta profile.",
+      "inspiration": [
+        "code review",
+        "change notes",
+        "editorial comments"
+      ],
+      "traits": [
+        "human_authored",
+        "list_like",
+        "inconsistent_separators"
+      ]
+    },
+    {
+      "id": "source_c_00",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_c_00/before.dat",
+      "after": "cases/source_c_00/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_01",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_c_01/before.dat",
+      "after": "cases/source_c_01/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_02",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_c_02/before.dat",
+      "after": "cases/source_c_02/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_03",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_c_03/before.dat",
+      "after": "cases/source_c_03/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_04",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_c_04/before.dat",
+      "after": "cases/source_c_04/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_05",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_c_05/before.dat",
+      "after": "cases/source_c_05/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_06",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/source_c_06/before.dat",
+      "after": "cases/source_c_06/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_07",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/source_c_07/before.dat",
+      "after": "cases/source_c_07/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_08",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/source_c_08/before.dat",
+      "after": "cases/source_c_08/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_c_09",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/source_c_09/before.dat",
+      "after": "cases/source_c_09/after.dat",
+      "note": "Readable block-structured source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "c",
+        "c++",
+        "systems code"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_00",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_js_00/before.dat",
+      "after": "cases/source_js_00/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_01",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_js_01/before.dat",
+      "after": "cases/source_js_01/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_02",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_js_02/before.dat",
+      "after": "cases/source_js_02/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_03",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_js_03/before.dat",
+      "after": "cases/source_js_03/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_04",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_js_04/before.dat",
+      "after": "cases/source_js_04/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_05",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_js_05/before.dat",
+      "after": "cases/source_js_05/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_06",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/source_js_06/before.dat",
+      "after": "cases/source_js_06/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_07",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/source_js_07/before.dat",
+      "after": "cases/source_js_07/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_08",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/source_js_08/before.dat",
+      "after": "cases/source_js_08/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_js_09",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/source_js_09/before.dat",
+      "after": "cases/source_js_09/after.dat",
+      "note": "Readable scripting code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "javascript",
+        "typescript"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "balanced_brackets"
+      ]
+    },
+    {
+      "id": "source_py_00",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_py_00/before.dat",
+      "after": "cases/source_py_00/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_01",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_py_01/before.dat",
+      "after": "cases/source_py_01/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_02",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_py_02/before.dat",
+      "after": "cases/source_py_02/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_03",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_py_03/before.dat",
+      "after": "cases/source_py_03/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_04",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_py_04/before.dat",
+      "after": "cases/source_py_04/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_05",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_py_05/before.dat",
+      "after": "cases/source_py_05/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_06",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/source_py_06/before.dat",
+      "after": "cases/source_py_06/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_07",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/source_py_07/before.dat",
+      "after": "cases/source_py_07/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_08",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/source_py_08/before.dat",
+      "after": "cases/source_py_08/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_py_09",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/source_py_09/before.dat",
+      "after": "cases/source_py_09/after.dat",
+      "note": "Readable indentation-based source code should remain on the plain text-delta profile.",
+      "inspiration": [
+        "python"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "indentation"
+      ]
+    },
+    {
+      "id": "source_sh_00",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_sh_00/before.dat",
+      "after": "cases/source_sh_00/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_01",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_sh_01/before.dat",
+      "after": "cases/source_sh_01/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_02",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_sh_02/before.dat",
+      "after": "cases/source_sh_02/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_03",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_sh_03/before.dat",
+      "after": "cases/source_sh_03/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_04",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_sh_04/before.dat",
+      "after": "cases/source_sh_04/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_05",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/source_sh_05/before.dat",
+      "after": "cases/source_sh_05/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_06",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/source_sh_06/before.dat",
+      "after": "cases/source_sh_06/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_07",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/source_sh_07/before.dat",
+      "after": "cases/source_sh_07/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_08",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/source_sh_08/before.dat",
+      "after": "cases/source_sh_08/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "source_sh_09",
+      "profile_family": "plain_text",
+      "artifact_family": "source_code",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/source_sh_09/before.dat",
+      "after": "cases/source_sh_09/after.dat",
+      "note": "Readable shell scripts should remain on the plain text-delta profile.",
+      "inspiration": [
+        "shell",
+        "automation scripts"
+      ],
+      "traits": [
+        "human_authored",
+        "source_like",
+        "command_oriented"
+      ]
+    },
+    {
+      "id": "mapping_00",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/mapping_00/before.dat",
+      "after": "cases/mapping_00/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_01",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/mapping_01/before.dat",
+      "after": "cases/mapping_01/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_02",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/mapping_02/before.dat",
+      "after": "cases/mapping_02/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_03",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/mapping_03/before.dat",
+      "after": "cases/mapping_03/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_04",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/mapping_04/before.dat",
+      "after": "cases/mapping_04/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_05",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/mapping_05/before.dat",
+      "after": "cases/mapping_05/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_06",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/mapping_06/before.dat",
+      "after": "cases/mapping_06/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_07",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/mapping_07/before.dat",
+      "after": "cases/mapping_07/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_08",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/mapping_08/before.dat",
+      "after": "cases/mapping_08/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_09",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/mapping_09/before.dat",
+      "after": "cases/mapping_09/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_10",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/mapping_10/before.dat",
+      "after": "cases/mapping_10/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "mapping_11",
+      "profile_family": "structured_text",
+      "artifact_family": "mapping_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/mapping_11/before.dat",
+      "after": "cases/mapping_11/after.dat",
+      "note": "Balanced key-value mappings should route to the text-structural profile.",
+      "inspiration": [
+        "json",
+        "yaml",
+        "toml"
+      ],
+      "traits": [
+        "regular_separators",
+        "balanced_brackets",
+        "mapping_like"
+      ]
+    },
+    {
+      "id": "assignment_00",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/assignment_00/before.dat",
+      "after": "cases/assignment_00/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_01",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/assignment_01/before.dat",
+      "after": "cases/assignment_01/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_02",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/assignment_02/before.dat",
+      "after": "cases/assignment_02/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_03",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/assignment_03/before.dat",
+      "after": "cases/assignment_03/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_04",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/assignment_04/before.dat",
+      "after": "cases/assignment_04/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_05",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/assignment_05/before.dat",
+      "after": "cases/assignment_05/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_06",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/assignment_06/before.dat",
+      "after": "cases/assignment_06/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_07",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/assignment_07/before.dat",
+      "after": "cases/assignment_07/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_08",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/assignment_08/before.dat",
+      "after": "cases/assignment_08/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_09",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/assignment_09/before.dat",
+      "after": "cases/assignment_09/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_10",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/assignment_10/before.dat",
+      "after": "cases/assignment_10/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "assignment_11",
+      "profile_family": "structured_text",
+      "artifact_family": "assignment_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/assignment_11/before.dat",
+      "after": "cases/assignment_11/after.dat",
+      "note": "Regular assignment records should route to the text-structural profile.",
+      "inspiration": [
+        "ini",
+        "properties",
+        "env"
+      ],
+      "traits": [
+        "regular_separators",
+        "record_like",
+        "multi_line"
+      ]
+    },
+    {
+      "id": "markup_00",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/markup_00/before.dat",
+      "after": "cases/markup_00/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_01",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/markup_01/before.dat",
+      "after": "cases/markup_01/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_02",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/markup_02/before.dat",
+      "after": "cases/markup_02/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_03",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/markup_03/before.dat",
+      "after": "cases/markup_03/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_04",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/markup_04/before.dat",
+      "after": "cases/markup_04/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_05",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/markup_05/before.dat",
+      "after": "cases/markup_05/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_06",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/markup_06/before.dat",
+      "after": "cases/markup_06/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_07",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/markup_07/before.dat",
+      "after": "cases/markup_07/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_08",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/markup_08/before.dat",
+      "after": "cases/markup_08/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_09",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/markup_09/before.dat",
+      "after": "cases/markup_09/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_10",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/markup_10/before.dat",
+      "after": "cases/markup_10/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "markup_11",
+      "profile_family": "structured_text",
+      "artifact_family": "markup_like",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/markup_11/before.dat",
+      "after": "cases/markup_11/after.dat",
+      "note": "Nested markup-like text should route to the text-structural profile.",
+      "inspiration": [
+        "xml",
+        "html",
+        "svg"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "regular_tags"
+      ]
+    },
+    {
+      "id": "tabular_00",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/tabular_00/before.dat",
+      "after": "cases/tabular_00/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_01",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/tabular_01/before.dat",
+      "after": "cases/tabular_01/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_02",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/tabular_02/before.dat",
+      "after": "cases/tabular_02/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_03",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/tabular_03/before.dat",
+      "after": "cases/tabular_03/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_04",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/tabular_04/before.dat",
+      "after": "cases/tabular_04/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_05",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/tabular_05/before.dat",
+      "after": "cases/tabular_05/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_06",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/tabular_06/before.dat",
+      "after": "cases/tabular_06/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_07",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/tabular_07/before.dat",
+      "after": "cases/tabular_07/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_08",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/tabular_08/before.dat",
+      "after": "cases/tabular_08/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_09",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/tabular_09/before.dat",
+      "after": "cases/tabular_09/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_10",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/tabular_10/before.dat",
+      "after": "cases/tabular_10/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "tabular_11",
+      "profile_family": "structured_text",
+      "artifact_family": "tabular_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/tabular_11/before.dat",
+      "after": "cases/tabular_11/after.dat",
+      "note": "Regular row-and-separator text should route to the text-structural profile.",
+      "inspiration": [
+        "csv",
+        "tsv",
+        "pipe-delimited"
+      ],
+      "traits": [
+        "regular_separators",
+        "row_oriented",
+        "repeated_columns"
+      ]
+    },
+    {
+      "id": "nested_00",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/nested_00/before.dat",
+      "after": "cases/nested_00/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_01",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/nested_01/before.dat",
+      "after": "cases/nested_01/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_02",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/nested_02/before.dat",
+      "after": "cases/nested_02/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_03",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/nested_03/before.dat",
+      "after": "cases/nested_03/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_04",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/nested_04/before.dat",
+      "after": "cases/nested_04/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_05",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/nested_05/before.dat",
+      "after": "cases/nested_05/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_06",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/nested_06/before.dat",
+      "after": "cases/nested_06/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_07",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "validation",
+      "before": "cases/nested_07/before.dat",
+      "after": "cases/nested_07/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_08",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/nested_08/before.dat",
+      "after": "cases/nested_08/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_09",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "test",
+      "before": "cases/nested_09/before.dat",
+      "after": "cases/nested_09/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_10",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/nested_10/before.dat",
+      "after": "cases/nested_10/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "nested_11",
+      "profile_family": "structured_text",
+      "artifact_family": "nested_text",
+      "expected_profile": "text-structural",
+      "split": "train",
+      "before": "cases/nested_11/before.dat",
+      "after": "cases/nested_11/after.dat",
+      "note": "Nested container text should route to the text-structural profile.",
+      "inspiration": [
+        "nested config",
+        "policy documents",
+        "manifest blocks"
+      ],
+      "traits": [
+        "balanced_brackets",
+        "nested_containers",
+        "list_like"
+      ]
+    },
+    {
+      "id": "separator_noise_00",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/separator_noise_00/before.dat",
+      "after": "cases/separator_noise_00/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_01",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/separator_noise_01/before.dat",
+      "after": "cases/separator_noise_01/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_02",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/separator_noise_02/before.dat",
+      "after": "cases/separator_noise_02/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_03",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/separator_noise_03/before.dat",
+      "after": "cases/separator_noise_03/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_04",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/separator_noise_04/before.dat",
+      "after": "cases/separator_noise_04/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_05",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/separator_noise_05/before.dat",
+      "after": "cases/separator_noise_05/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_06",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/separator_noise_06/before.dat",
+      "after": "cases/separator_noise_06/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_07",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/separator_noise_07/before.dat",
+      "after": "cases/separator_noise_07/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_08",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/separator_noise_08/before.dat",
+      "after": "cases/separator_noise_08/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "separator_noise_09",
+      "profile_family": "plain_text",
+      "artifact_family": "separator_noise",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/separator_noise_09/before.dat",
+      "after": "cases/separator_noise_09/after.dat",
+      "note": "Separator-heavy prose must not be mistaken for true structure.",
+      "inspiration": [
+        "comma prose",
+        "inline notes"
+      ],
+      "traits": [
+        "human_authored",
+        "separator_heavy",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_00",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/symbol_noise_00/before.dat",
+      "after": "cases/symbol_noise_00/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_01",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/symbol_noise_01/before.dat",
+      "after": "cases/symbol_noise_01/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_02",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/symbol_noise_02/before.dat",
+      "after": "cases/symbol_noise_02/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_03",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/symbol_noise_03/before.dat",
+      "after": "cases/symbol_noise_03/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_04",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/symbol_noise_04/before.dat",
+      "after": "cases/symbol_noise_04/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_05",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/symbol_noise_05/before.dat",
+      "after": "cases/symbol_noise_05/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_06",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/symbol_noise_06/before.dat",
+      "after": "cases/symbol_noise_06/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_07",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/symbol_noise_07/before.dat",
+      "after": "cases/symbol_noise_07/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_08",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/symbol_noise_08/before.dat",
+      "after": "cases/symbol_noise_08/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "symbol_noise_09",
+      "profile_family": "plain_text",
+      "artifact_family": "paired_symbol_noise",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/symbol_noise_09/before.dat",
+      "after": "cases/symbol_noise_09/after.dat",
+      "note": "Readable text with symbolic notation should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "technical notes",
+        "mathematical prose"
+      ],
+      "traits": [
+        "human_authored",
+        "symbolic",
+        "irregular"
+      ]
+    },
+    {
+      "id": "outline_noise_00",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/outline_noise_00/before.dat",
+      "after": "cases/outline_noise_00/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_01",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/outline_noise_01/before.dat",
+      "after": "cases/outline_noise_01/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_02",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/outline_noise_02/before.dat",
+      "after": "cases/outline_noise_02/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_03",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/outline_noise_03/before.dat",
+      "after": "cases/outline_noise_03/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_04",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/outline_noise_04/before.dat",
+      "after": "cases/outline_noise_04/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_05",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/outline_noise_05/before.dat",
+      "after": "cases/outline_noise_05/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_06",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/outline_noise_06/before.dat",
+      "after": "cases/outline_noise_06/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_07",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "validation",
+      "before": "cases/outline_noise_07/before.dat",
+      "after": "cases/outline_noise_07/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_08",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/outline_noise_08/before.dat",
+      "after": "cases/outline_noise_08/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "outline_noise_09",
+      "profile_family": "plain_text",
+      "artifact_family": "outline_like_text",
+      "expected_profile": "text-delta",
+      "split": "test",
+      "before": "cases/outline_noise_09/before.dat",
+      "after": "cases/outline_noise_09/after.dat",
+      "note": "Human outline text should remain on the plain text-delta profile when its structure is inconsistent.",
+      "inspiration": [
+        "meeting notes",
+        "draft outlines",
+        "checklists"
+      ],
+      "traits": [
+        "human_authored",
+        "outline_like",
+        "inconsistent_structure"
+      ]
+    },
+    {
+      "id": "minified_js_00",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_00/before.dat",
+      "after": "cases/minified_js_00/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_01",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_01/before.dat",
+      "after": "cases/minified_js_01/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_02",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_02/before.dat",
+      "after": "cases/minified_js_02/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_03",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_03/before.dat",
+      "after": "cases/minified_js_03/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_04",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_04/before.dat",
+      "after": "cases/minified_js_04/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_05",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_05/before.dat",
+      "after": "cases/minified_js_05/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_06",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "validation",
+      "before": "cases/minified_js_06/before.dat",
+      "after": "cases/minified_js_06/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_07",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "validation",
+      "before": "cases/minified_js_07/before.dat",
+      "after": "cases/minified_js_07/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_08",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "test",
+      "before": "cases/minified_js_08/before.dat",
+      "after": "cases/minified_js_08/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_09",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "test",
+      "before": "cases/minified_js_09/before.dat",
+      "after": "cases/minified_js_09/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_10",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_10/before.dat",
+      "after": "cases/minified_js_10/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_11",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_11/before.dat",
+      "after": "cases/minified_js_11/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_12",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_12/before.dat",
+      "after": "cases/minified_js_12/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_js_13",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_js_13/before.dat",
+      "after": "cases/minified_js_13/after.dat",
+      "note": "Dense single-line assets should route to the text-generated profile.",
+      "inspiration": [
+        "minified javascript",
+        "bundled code"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_00",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_markup_00/before.dat",
+      "after": "cases/minified_markup_00/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_01",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_markup_01/before.dat",
+      "after": "cases/minified_markup_01/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_02",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_markup_02/before.dat",
+      "after": "cases/minified_markup_02/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_03",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_markup_03/before.dat",
+      "after": "cases/minified_markup_03/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_04",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_markup_04/before.dat",
+      "after": "cases/minified_markup_04/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_05",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/minified_markup_05/before.dat",
+      "after": "cases/minified_markup_05/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_06",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "validation",
+      "before": "cases/minified_markup_06/before.dat",
+      "after": "cases/minified_markup_06/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_07",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "validation",
+      "before": "cases/minified_markup_07/before.dat",
+      "after": "cases/minified_markup_07/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_08",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "test",
+      "before": "cases/minified_markup_08/before.dat",
+      "after": "cases/minified_markup_08/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "minified_markup_09",
+      "profile_family": "generated_text",
+      "artifact_family": "dense_single_line_text",
+      "expected_profile": "text-generated",
+      "split": "test",
+      "before": "cases/minified_markup_09/before.dat",
+      "after": "cases/minified_markup_09/after.dat",
+      "note": "Single-line minified markup should route to the text-generated profile despite nested delimiters.",
+      "inspiration": [
+        "minified html",
+        "minified svg"
+      ],
+      "traits": [
+        "machine_shaped",
+        "single_line",
+        "dense_symbols"
+      ]
+    },
+    {
+      "id": "repetitive_00",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_00/before.dat",
+      "after": "cases/repetitive_00/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_01",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_01/before.dat",
+      "after": "cases/repetitive_01/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_02",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_02/before.dat",
+      "after": "cases/repetitive_02/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_03",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_03/before.dat",
+      "after": "cases/repetitive_03/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_04",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_04/before.dat",
+      "after": "cases/repetitive_04/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_05",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_05/before.dat",
+      "after": "cases/repetitive_05/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_06",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "validation",
+      "before": "cases/repetitive_06/before.dat",
+      "after": "cases/repetitive_06/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_07",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "validation",
+      "before": "cases/repetitive_07/before.dat",
+      "after": "cases/repetitive_07/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_08",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "test",
+      "before": "cases/repetitive_08/before.dat",
+      "after": "cases/repetitive_08/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_09",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "test",
+      "before": "cases/repetitive_09/before.dat",
+      "after": "cases/repetitive_09/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_10",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_10/before.dat",
+      "after": "cases/repetitive_10/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_11",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_11/before.dat",
+      "after": "cases/repetitive_11/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_12",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_12/before.dat",
+      "after": "cases/repetitive_12/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "repetitive_13",
+      "profile_family": "generated_text",
+      "artifact_family": "repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/repetitive_13/before.dat",
+      "after": "cases/repetitive_13/after.dat",
+      "note": "Highly repetitive machine-generated records should route to the text-generated profile.",
+      "inspiration": [
+        "logs",
+        "telemetry",
+        "trace output"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "separator_regular"
+      ]
+    },
+    {
+      "id": "snapshot_00",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/snapshot_00/before.dat",
+      "after": "cases/snapshot_00/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_01",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/snapshot_01/before.dat",
+      "after": "cases/snapshot_01/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_02",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/snapshot_02/before.dat",
+      "after": "cases/snapshot_02/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_03",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/snapshot_03/before.dat",
+      "after": "cases/snapshot_03/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_04",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/snapshot_04/before.dat",
+      "after": "cases/snapshot_04/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_05",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/snapshot_05/before.dat",
+      "after": "cases/snapshot_05/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_06",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "validation",
+      "before": "cases/snapshot_06/before.dat",
+      "after": "cases/snapshot_06/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_07",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "validation",
+      "before": "cases/snapshot_07/before.dat",
+      "after": "cases/snapshot_07/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_08",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "test",
+      "before": "cases/snapshot_08/before.dat",
+      "after": "cases/snapshot_08/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_09",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "test",
+      "before": "cases/snapshot_09/before.dat",
+      "after": "cases/snapshot_09/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_10",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/snapshot_10/before.dat",
+      "after": "cases/snapshot_10/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "snapshot_11",
+      "profile_family": "generated_text",
+      "artifact_family": "snapshot_records",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/snapshot_11/before.dat",
+      "after": "cases/snapshot_11/after.dat",
+      "note": "Template-dominated snapshot records should route to the text-generated profile even when they remain readable.",
+      "inspiration": [
+        "golden files",
+        "benchmark snapshots",
+        "test reports"
+      ],
+      "traits": [
+        "machine_shaped",
+        "repetitive_templates",
+        "human_readable"
+      ]
+    },
+    {
+      "id": "binary_00",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_00/before.dat",
+      "after": "cases/binary_00/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_01",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_01/before.dat",
+      "after": "cases/binary_01/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_02",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_02/before.dat",
+      "after": "cases/binary_02/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_03",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_03/before.dat",
+      "after": "cases/binary_03/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_04",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_04/before.dat",
+      "after": "cases/binary_04/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_05",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_05/before.dat",
+      "after": "cases/binary_05/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_06",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "validation",
+      "before": "cases/binary_06/before.dat",
+      "after": "cases/binary_06/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_07",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "validation",
+      "before": "cases/binary_07/before.dat",
+      "after": "cases/binary_07/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_08",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "test",
+      "before": "cases/binary_08/before.dat",
+      "after": "cases/binary_08/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_09",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "test",
+      "before": "cases/binary_09/before.dat",
+      "after": "cases/binary_09/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_10",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_10/before.dat",
+      "after": "cases/binary_10/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_11",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_11/before.dat",
+      "after": "cases/binary_11/after.dat",
+      "note": "Small binary content should use the binary-safe profile.",
+      "inspiration": [
+        "images",
+        "archives",
+        "compiled objects"
+      ],
+      "traits": [
+        "binary",
+        "small",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "binary_medium_00",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_data_records",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_medium_00/before.dat",
+      "after": "cases/binary_medium_00/after.dat",
+      "note": "Medium-size binary data should still use the binary-safe profile.",
+      "inspiration": [
+        "encoded records",
+        "packed snapshots",
+        "binary data blocks"
+      ],
+      "traits": [
+        "binary",
+        "medium",
+        "inspectable_binary_data"
+      ]
+    },
+    {
+      "id": "binary_medium_01",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_data_records",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_medium_01/before.dat",
+      "after": "cases/binary_medium_01/after.dat",
+      "note": "Medium-size binary data should still use the binary-safe profile.",
+      "inspiration": [
+        "encoded records",
+        "packed snapshots",
+        "binary data blocks"
+      ],
+      "traits": [
+        "binary",
+        "medium",
+        "inspectable_binary_data"
+      ]
+    },
+    {
+      "id": "binary_medium_02",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_data_records",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_medium_02/before.dat",
+      "after": "cases/binary_medium_02/after.dat",
+      "note": "Medium-size binary data should still use the binary-safe profile.",
+      "inspiration": [
+        "encoded records",
+        "packed snapshots",
+        "binary data blocks"
+      ],
+      "traits": [
+        "binary",
+        "medium",
+        "inspectable_binary_data"
+      ]
+    },
+    {
+      "id": "binary_medium_03",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_data_records",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_medium_03/before.dat",
+      "after": "cases/binary_medium_03/after.dat",
+      "note": "Medium-size binary data should still use the binary-safe profile.",
+      "inspiration": [
+        "encoded records",
+        "packed snapshots",
+        "binary data blocks"
+      ],
+      "traits": [
+        "binary",
+        "medium",
+        "inspectable_binary_data"
+      ]
+    },
+    {
+      "id": "binary_medium_04",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_data_records",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_medium_04/before.dat",
+      "after": "cases/binary_medium_04/after.dat",
+      "note": "Medium-size binary data should still use the binary-safe profile.",
+      "inspiration": [
+        "encoded records",
+        "packed snapshots",
+        "binary data blocks"
+      ],
+      "traits": [
+        "binary",
+        "medium",
+        "inspectable_binary_data"
+      ]
+    },
+    {
+      "id": "binary_medium_05",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_data_records",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/binary_medium_05/before.dat",
+      "after": "cases/binary_medium_05/after.dat",
+      "note": "Medium-size binary data should still use the binary-safe profile.",
+      "inspiration": [
+        "encoded records",
+        "packed snapshots",
+        "binary data blocks"
+      ],
+      "traits": [
+        "binary",
+        "medium",
+        "inspectable_binary_data"
+      ]
+    },
+    {
+      "id": "binary_medium_06",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_data_records",
+      "expected_profile": "binary",
+      "split": "validation",
+      "before": "cases/binary_medium_06/before.dat",
+      "after": "cases/binary_medium_06/after.dat",
+      "note": "Medium-size binary data should still use the binary-safe profile.",
+      "inspiration": [
+        "encoded records",
+        "packed snapshots",
+        "binary data blocks"
+      ],
+      "traits": [
+        "binary",
+        "medium",
+        "inspectable_binary_data"
+      ]
+    },
+    {
+      "id": "binary_medium_07",
+      "profile_family": "binary_blob",
+      "artifact_family": "binary_data_records",
+      "expected_profile": "binary",
+      "split": "validation",
+      "before": "cases/binary_medium_07/before.dat",
+      "after": "cases/binary_medium_07/after.dat",
+      "note": "Medium-size binary data should still use the binary-safe profile.",
+      "inspiration": [
+        "encoded records",
+        "packed snapshots",
+        "binary data blocks"
+      ],
+      "traits": [
+        "binary",
+        "medium",
+        "inspectable_binary_data"
+      ]
+    },
+    {
+      "id": "large_prose_00",
+      "profile_family": "plain_text",
+      "artifact_family": "large_natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/large_prose_00/before.dat",
+      "after": "cases/large_prose_00/after.dat",
+      "note": "Large ordinary text should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "large documentation",
+        "reports"
+      ],
+      "traits": [
+        "human_authored",
+        "large",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "large_prose_01",
+      "profile_family": "plain_text",
+      "artifact_family": "large_natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/large_prose_01/before.dat",
+      "after": "cases/large_prose_01/after.dat",
+      "note": "Large ordinary text should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "large documentation",
+        "reports"
+      ],
+      "traits": [
+        "human_authored",
+        "large",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "large_prose_02",
+      "profile_family": "plain_text",
+      "artifact_family": "large_natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/large_prose_02/before.dat",
+      "after": "cases/large_prose_02/after.dat",
+      "note": "Large ordinary text should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "large documentation",
+        "reports"
+      ],
+      "traits": [
+        "human_authored",
+        "large",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "large_prose_03",
+      "profile_family": "plain_text",
+      "artifact_family": "large_natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/large_prose_03/before.dat",
+      "after": "cases/large_prose_03/after.dat",
+      "note": "Large ordinary text should still remain on the plain text-delta profile.",
+      "inspiration": [
+        "large documentation",
+        "reports"
+      ],
+      "traits": [
+        "human_authored",
+        "large",
+        "varied_punctuation"
+      ]
+    },
+    {
+      "id": "large_machine_00",
+      "profile_family": "generated_text",
+      "artifact_family": "large_repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/large_machine_00/before.dat",
+      "after": "cases/large_machine_00/after.dat",
+      "note": "Large repetitive machine text should route to the text-generated profile.",
+      "inspiration": [
+        "large logs",
+        "telemetry dumps"
+      ],
+      "traits": [
+        "machine_shaped",
+        "large",
+        "repetitive_templates"
+      ]
+    },
+    {
+      "id": "large_machine_01",
+      "profile_family": "generated_text",
+      "artifact_family": "large_repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/large_machine_01/before.dat",
+      "after": "cases/large_machine_01/after.dat",
+      "note": "Large repetitive machine text should route to the text-generated profile.",
+      "inspiration": [
+        "large logs",
+        "telemetry dumps"
+      ],
+      "traits": [
+        "machine_shaped",
+        "large",
+        "repetitive_templates"
+      ]
+    },
+    {
+      "id": "large_machine_02",
+      "profile_family": "generated_text",
+      "artifact_family": "large_repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/large_machine_02/before.dat",
+      "after": "cases/large_machine_02/after.dat",
+      "note": "Large repetitive machine text should route to the text-generated profile.",
+      "inspiration": [
+        "large logs",
+        "telemetry dumps"
+      ],
+      "traits": [
+        "machine_shaped",
+        "large",
+        "repetitive_templates"
+      ]
+    },
+    {
+      "id": "large_machine_03",
+      "profile_family": "generated_text",
+      "artifact_family": "large_repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/large_machine_03/before.dat",
+      "after": "cases/large_machine_03/after.dat",
+      "note": "Large repetitive machine text should route to the text-generated profile.",
+      "inspiration": [
+        "large logs",
+        "telemetry dumps"
+      ],
+      "traits": [
+        "machine_shaped",
+        "large",
+        "repetitive_templates"
+      ]
+    },
+    {
+      "id": "large_binary_00",
+      "profile_family": "binary_blob",
+      "artifact_family": "large_binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/large_binary_00/before.dat",
+      "after": "cases/large_binary_00/after.dat",
+      "note": "Large binary blobs should still be routed to the binary-safe profile.",
+      "inspiration": [
+        "disk images",
+        "archives",
+        "compiled artefacts"
+      ],
+      "traits": [
+        "binary",
+        "large",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "large_binary_01",
+      "profile_family": "binary_blob",
+      "artifact_family": "large_binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/large_binary_01/before.dat",
+      "after": "cases/large_binary_01/after.dat",
+      "note": "Large binary blobs should still be routed to the binary-safe profile.",
+      "inspiration": [
+        "disk images",
+        "archives",
+        "compiled artefacts"
+      ],
+      "traits": [
+        "binary",
+        "large",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "large_binary_02",
+      "profile_family": "binary_blob",
+      "artifact_family": "large_binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/large_binary_02/before.dat",
+      "after": "cases/large_binary_02/after.dat",
+      "note": "Large binary blobs should still be routed to the binary-safe profile.",
+      "inspiration": [
+        "disk images",
+        "archives",
+        "compiled artefacts"
+      ],
+      "traits": [
+        "binary",
+        "large",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "large_binary_03",
+      "profile_family": "binary_blob",
+      "artifact_family": "large_binary_blob",
+      "expected_profile": "binary",
+      "split": "train",
+      "before": "cases/large_binary_03/before.dat",
+      "after": "cases/large_binary_03/after.dat",
+      "note": "Large binary blobs should still be routed to the binary-safe profile.",
+      "inspiration": [
+        "disk images",
+        "archives",
+        "compiled artefacts"
+      ],
+      "traits": [
+        "binary",
+        "large",
+        "unsafe_for_text_diff"
+      ]
+    },
+    {
+      "id": "huge_prose_00",
+      "profile_family": "plain_text",
+      "artifact_family": "huge_natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/huge_prose_00/before.dat",
+      "after": "cases/huge_prose_00/after.dat",
+      "note": "Huge ordinary text should remain on the text-delta profile even when routing uses a bounded analysis budget.",
+      "inspiration": [
+        "very large reports",
+        "human-written logs",
+        "long narrative drafts"
+      ],
+      "traits": [
+        "human_authored",
+        "huge",
+        "varied_punctuation",
+        "mixed_prose_shapes"
+      ]
+    },
+    {
+      "id": "huge_prose_01",
+      "profile_family": "plain_text",
+      "artifact_family": "huge_natural_language",
+      "expected_profile": "text-delta",
+      "split": "train",
+      "before": "cases/huge_prose_01/before.dat",
+      "after": "cases/huge_prose_01/after.dat",
+      "note": "Huge ordinary text should remain on the text-delta profile even when routing uses a bounded analysis budget.",
+      "inspiration": [
+        "very large reports",
+        "human-written logs",
+        "long narrative drafts"
+      ],
+      "traits": [
+        "human_authored",
+        "huge",
+        "varied_punctuation",
+        "mixed_prose_shapes"
+      ]
+    },
+    {
+      "id": "huge_machine_00",
+      "profile_family": "generated_text",
+      "artifact_family": "huge_repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/huge_machine_00/before.dat",
+      "after": "cases/huge_machine_00/after.dat",
+      "note": "Huge repetitive machine text should route correctly under the bounded routing budget.",
+      "inspiration": [
+        "massive telemetry",
+        "streamed log feeds"
+      ],
+      "traits": [
+        "machine_shaped",
+        "huge",
+        "repetitive_templates"
+      ]
+    },
+    {
+      "id": "huge_machine_01",
+      "profile_family": "generated_text",
+      "artifact_family": "huge_repetitive_machine_text",
+      "expected_profile": "text-generated",
+      "split": "train",
+      "before": "cases/huge_machine_01/before.dat",
+      "after": "cases/huge_machine_01/after.dat",
+      "note": "Huge repetitive machine text should route correctly under the bounded routing budget.",
+      "inspiration": [
+        "massive telemetry",
+        "streamed log feeds"
+      ],
+      "traits": [
+        "machine_shaped",
+        "huge",
+        "repetitive_templates"
+      ]
+    }
+  ]
+}

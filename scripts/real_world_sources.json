@@ -1,0 +1,65 @@
+[
+  {
+    "name": "git",
+    "url": "https://github.com/git/git.git",
+    "depth": 80,
+    "scan_commits": 60,
+    "target_pairs": 8,
+    "max_file_bytes": 524288,
+    "rationale": "Core C codebase with extensive history, documentation, tests, and mixed repository artefacts."
+  },
+  {
+    "name": "sqlite",
+    "url": "https://github.com/sqlite/sqlite.git",
+    "depth": 80,
+    "scan_commits": 60,
+    "target_pairs": 8,
+    "max_file_bytes": 524288,
+    "rationale": "Compact but mature C repository with source, build metadata, and documentation-oriented text."
+  },
+  {
+    "name": "cpython",
+    "url": "https://github.com/python/cpython.git",
+    "depth": 80,
+    "scan_commits": 60,
+    "target_pairs": 8,
+    "max_file_bytes": 524288,
+    "rationale": "Large multi-language systems repository with C, Python, docs, configuration, and generated-adjacent artefacts."
+  },
+  {
+    "name": "ripgrep",
+    "url": "https://github.com/BurntSushi/ripgrep.git",
+    "depth": 80,
+    "scan_commits": 60,
+    "target_pairs": 8,
+    "max_file_bytes": 524288,
+    "rationale": "Rust-centric repository with source, config, docs, and CI text that broadens language diversity."
+  },
+  {
+    "name": "nginx",
+    "url": "https://github.com/nginx/nginx.git",
+    "depth": 80,
+    "scan_commits": 60,
+    "target_pairs": 8,
+    "max_file_bytes": 524288,
+    "rationale": "Widely used C codebase with configuration-heavy text and a stable, auditable history."
+  },
+  {
+    "name": "neovim",
+    "url": "https://github.com/neovim/neovim.git",
+    "depth": 80,
+    "scan_commits": 60,
+    "target_pairs": 8,
+    "max_file_bytes": 524288,
+    "rationale": "Mixed C and Lua repository with source, scripts, docs, and configuration-shaped files."
+  },
+  {
+    "name": "bootstrap",
+    "url": "https://github.com/twbs/bootstrap.git",
+    "depth": 80,
+    "scan_commits": 60,
+    "target_pairs": 8,
+    "max_file_bytes": 524288,
+    "rationale": "Front-end framework repository with structured configuration, source text, and compiled distribution assets."
+  }
+]
