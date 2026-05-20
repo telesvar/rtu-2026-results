@@ -415,6 +415,11 @@ def render_header(params: dict[str, float]) -> str:
         "#ifndef POLICY_PARAMS_H",
         "#define POLICY_PARAMS_H",
         "",
+        "/*",
+        " * Generated policy parameters for smart-diff.",
+        " * Regenerate with: python3 scripts/tune_policy.py",
+        " */",
+        "",
     ]
     for key, value in params.items():
         lines.append(f"#define {key} {format_param_value(key, value)}")

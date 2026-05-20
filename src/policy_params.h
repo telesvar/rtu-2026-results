@@ -1,10 +1,10 @@
 #ifndef POLICY_PARAMS_H
 #define POLICY_PARAMS_H
 
-
-
-
-
+/*
+ * Generated policy parameters for smart-diff.
+ * Regenerate with: python3 scripts/tune_policy.py
+ */
 
 #define SD_POLICY_BINARY_PRINTABLE_THRESHOLD 0.85
 #define SD_POLICY_ANALYSIS_MAX_BYTES 262144
